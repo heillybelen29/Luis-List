@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+
+body{
+
+    background-image: url("fondo.png.png");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+.container{
+
+    width:390px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:35px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,0.08);
+
+    text-align:center;
+
+}
+
+
+h1{
+
+    font-size:32px;
+
+    text-align:center;
+
+    color:#ff8c00;
+
+    margin-bottom:8px;
+
+}
+
+
+.subtitle{
+
+    text-align:center;
+
+    color:#777;
+
+    margin-bottom:20px;
+
+}
+
+
+#trophyCounter{
+
+    background:#fff3e0;
+
+    padding:12px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    font-weight:bold;
+
+    color:#ff8c00;
+
+    margin-bottom:25px;
+
+}
+.input-area{
+
+    display:flex;
+
+    gap:10px;
+
+}
+input{
+
+    flex:1;
+
+    border:none;
+
+    background:#f2f2f2;
+
+    padding:14px;
+
+    border-radius:18px;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+button{
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#ff8c00;
+
+    color:white;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+}
+
+
+
+ul{
+
+    list-style:none;
+
+    margin-top:25px;
+
+}
+
+
+
+li{
+
+    background:#fafafa;
+
+    padding:18px;
+
+    border-radius:20px;
+
+    margin-bottom:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    border:1px solid #eee;
+
+}
+
+
+
+li:hover{
+
+    transform:scale(1.03);
+
+}
+
+
+.completed{
+
+    text-decoration:line-through;
+
+    opacity:.5;
+
+}
+#messageBox{
+
+    margin-top:15px;
+
+    min-height:50px;
+
+    background:#fff8ec;
+
+    color:#ff8c00;
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:10px;
+
+    font-weight:600;
+
+    opacity:0;
+
+    transition:.4s;
+
+}
+
+#messageBox.show{
+
+    opacity:1;
+
+}
+#date{
+
+    text-align:center;
+
+    color:#777;
+
+    margin-bottom:10px;
+
+    font-size:15px;
+
+}
